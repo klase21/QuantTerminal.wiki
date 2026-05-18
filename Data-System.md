@@ -1,7 +1,7 @@
 
 ---
 
-# 3. Realtime Data System
+# Data System
 
 ```md
 # Realtime Data System
