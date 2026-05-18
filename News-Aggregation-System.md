@@ -28,11 +28,3 @@ Keyword Detection
 Sentiment Analysis
     ↓
 Terminal Feed
-
-
-## Planned Features
-realtime alerts
-AI summaries
-sentiment scoring
-macro event tagging
-exchange impact analysis
