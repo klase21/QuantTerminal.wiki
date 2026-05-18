@@ -1,5 +1,3 @@
-# News Aggregation System
-
 QuantTerminal plans to aggregate crypto and geopolitical news from multiple global sources.
 
 ## Regions
