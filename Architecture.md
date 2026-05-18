@@ -1,6 +1,6 @@
 QuantTerminal uses a modular realtime streaming architecture.
 
-```text
+```md
 Exchange Streams
         ↓
 WebSocket Hooks
