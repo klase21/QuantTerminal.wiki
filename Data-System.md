@@ -1,8 +1,6 @@
 
 ---
 
-# Data System
-
 ```md
 # Realtime Data System
 
