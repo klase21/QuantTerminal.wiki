@@ -16,7 +16,7 @@ QuantTerminal plans to aggregate crypto and geopolitical news from multiple glob
 
 ## Pipeline
 
-```md
+```text
 News Source
     ↓
 Headline Extraction
@@ -28,3 +28,11 @@ Keyword Detection
 Sentiment Analysis
     ↓
 Terminal Feed
+
+
+## Planned Features
+realtime alerts
+AI summaries
+sentiment scoring
+macro event tagging
+exchange impact analysis
