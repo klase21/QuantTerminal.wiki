@@ -1,5 +1,3 @@
-# Architecture
-
 QuantTerminal uses a modular realtime streaming architecture.
 
 ```text
