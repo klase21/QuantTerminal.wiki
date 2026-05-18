@@ -16,7 +16,7 @@ QuantTerminal plans to aggregate crypto and geopolitical news from multiple glob
 
 ## Pipeline
 
-```text
+```md
 News Source
     ↓
 Headline Extraction
