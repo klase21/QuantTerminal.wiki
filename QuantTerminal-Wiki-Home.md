@@ -1,5 +1,3 @@
-# QuantTerminal Wiki
-
 QuantTerminal is a realtime geopolitical + market intelligence terminal designed for crypto traders, researchers, and exchange strategy teams.
 
 This wiki documents the internal architecture, data systems, roadmap, and intelligence infrastructure behind the platform.
