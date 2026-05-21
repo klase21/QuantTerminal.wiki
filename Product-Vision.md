@@ -1,5 +1,3 @@
-# Product Vision
-
 ## Why QuantTerminal Exists
 
 Most crypto dashboards today primarily answer one question:
