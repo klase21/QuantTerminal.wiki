@@ -1,5 +1,3 @@
-# Narrative Intelligence
-
 ## Overview
 
 Narrative Intelligence is one of QuantTerminal's core systems.
