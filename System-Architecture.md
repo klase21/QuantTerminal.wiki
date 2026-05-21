@@ -1,5 +1,3 @@
-# System Architecture
-
 ## High-Level Flow
 
 ```txt
